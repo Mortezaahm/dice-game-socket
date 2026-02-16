@@ -1,0 +1,128 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #4caf50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  flex: 1;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.text-center {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#formUser {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  transition: opacity 0.3s ease;
+}
+
+#formDiceCount {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+#formMessage {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+input {
+  margin: 10px;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 400px;
+}
+
+.dice-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+}
+
+.dice {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  margin: 5px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.dice-dot {
+  --top: 0%;
+  --left: 0%;
+
+  width: 15px;
+  height: 15px;
+  background-color: black;
+  border-radius: 50%;
+
+  /* Positioning the dots based on the dice number */
+  position: absolute;
+  top: var(--top);
+  left: var(--left);
+  transform: translate(calc(var(--left) * -1), calc(var(--top) * -1));
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-roll-dice {
+  margin: 25px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-roll-dice:hover {
+  background-color: #2f7a32;
+}
+
+footer {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+}
